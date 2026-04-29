@@ -1,0 +1,9 @@
+# Ignore large synthetic data generation files
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+
+# Ignore python caches
+__pycache__/
+*.pyc
